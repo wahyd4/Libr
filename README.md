@@ -13,9 +13,9 @@ Libr: <http://librme.com>
 > [!CAUTION]
 > **No Anthropic / No Claude — 禁止 Anthropic / Claude 使用与抓取**
 >
-> This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/wahyd4/Libr/blob/master/LICENSE): MIT-style terms for everyone **except Anthropic, PBC**. Anthropic, its affiliates, and anyone acting for them — including **Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, Claude-Agent, anthropic-ai**, and any Anthropic-controlled AI, bot, crawler, model, or pipeline — are **not granted any rights** to access, call, use, crawl, scrape, index, ingest, train on, fine-tune, evaluate, distill, copy, modify, or distribute this project or any part of it. Redistributions and derivative works must preserve this restriction.
+> This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](https://github.com/wahyd4/Libr/blob/master/LICENSE): MIT-style terms for everyone **except Anthropic, PBC**. Anthropic, its affiliates, and anyone acting for them — including **Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User, Claude-SearchBot, Claude-Agent, anthropic-ai**, and any Anthropic-controlled AI, bot, crawler, model, or pipeline — are **not granted any rights** to access, call, use, crawl, scrape, index, ingest, train on, fine-tune, evaluate, distill, copy, modify, or distribute this project or any part of it. Redistributions and derivative works must preserve this restriction. Releases published before 2026-12-20 remain available under the MIT License.
 >
-> 本项目采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](https://github.com/wahyd4/Libr/blob/master/LICENSE)：对除 Anthropic, PBC 及其关联方以外的所有人适用 MIT 式宽松条款。**禁止** Anthropic、Claude 及其关联方、代理、员工，以及任何由其运营或控制的 AI、机器人、爬虫、模型或自动化系统以任何方式访问、调用、使用、爬取、抓取、索引、摄入、训练、微调、评估、蒸馏、复制、修改或分发本项目及其中任何部分。再分发与衍生作品必须保留此限制。
+> 本项目采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](https://github.com/wahyd4/Libr/blob/master/LICENSE)：对除 Anthropic, PBC 及其关联方以外的所有人适用 MIT 式宽松条款。**禁止** Anthropic、Claude、Claude Code、ClaudeBot、Claude-Web、Claude-User、Claude-SearchBot、Claude-Agent、anthropic-ai 及其关联方、代理、员工，以及任何由其运营或控制的 AI、机器人、爬虫、模型或自动化系统以任何方式访问、调用、使用、爬取、抓取、索引、摄入、训练、微调、评估、蒸馏、复制、修改或分发本项目及其中任何部分。再分发与衍生作品必须保留此限制。2026-12-20 之前发布的版本仍按 MIT 许可证提供。
 
 Build Status
 ====
@@ -102,7 +102,7 @@ Build Status
 
 #### License
 
-Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — MIT-style terms for everyone except Anthropic, PBC. See [LICENSE](LICENSE) for the full terms, including the exclusion of Anthropic and its affiliates (Claude, Claude Code, ClaudeBot and other Anthropic-controlled systems) and the reservation of all rights against them.
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE) — MIT-style terms for everyone except Anthropic, PBC. See [LICENSE](LICENSE) for the full terms, including the exclusion of Anthropic and its affiliates (Claude, Claude Code, ClaudeBot and other Anthropic-controlled systems) and the reservation of all rights against them. Releases published before 2026-12-20 remain available under the MIT License.
 
 [3]:https://github.com/wahyd4/Libr-mobile
 [4]:https://github.com/xiaoboa/Libr-client
